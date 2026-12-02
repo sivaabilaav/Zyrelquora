@@ -147,7 +147,7 @@ WSGI_APPLICATION = "config.wsgi.application"
 
 
 # --------------------------------------------------
-# DATABASE - MYSQL
+# DATABASE - MYSQL (TiDB Cloud with SSL)
 # --------------------------------------------------
 
 DATABASES = {
@@ -160,6 +160,12 @@ DATABASES = {
         "PORT": os.getenv("DB_PORT", "3306"),
         "OPTIONS": {
             "charset": "utf8mb4",
+            "ssl": {
+                "ca": os.getenv(
+                    "DB_SSL_CA",
+                    "/etc/ssl/certs/ca-certificates.crt"
+                ),
+            },
         },
         "CONN_MAX_AGE": 60,
     }
