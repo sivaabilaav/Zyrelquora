@@ -1,8 +1,10 @@
+
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# Virtual environment
+# Virtual environments
 venv/
 venv312/
 .venv/
@@ -19,6 +21,13 @@ staticfiles/
 *.sqlite3
 db.sqlite3
 
+# Node.js dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+
 # IDE and editor files
 .vscode/
 .idea/
@@ -27,4 +36,5 @@ db.sqlite3
 .DS_Store
 Thumbs.db
 
+# Log files
 *.log
