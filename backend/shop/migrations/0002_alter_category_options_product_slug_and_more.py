@@ -21,7 +21,7 @@ class Migration(migrations.Migration):
             field=models.SlugField(
                 blank=True,
                 null=True,
-                unique=True
+                unique=False
             ),
         ),
         migrations.AlterField(
